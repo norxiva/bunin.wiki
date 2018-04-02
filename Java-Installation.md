@@ -10,3 +10,9 @@
     sudo apt update
     sudo apt install oracle-java8-installer
 
+
+## Reference
+
+http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html
+
+http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html
