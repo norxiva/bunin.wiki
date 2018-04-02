@@ -41,3 +41,10 @@ version: 8.7.1
 #### usage
 
     axel -n <thread number> <url>
+
+### scp usage
+
+e.g.
+
+    scp <localfile> <username>:<remote_ip>:<remote_path>
+
