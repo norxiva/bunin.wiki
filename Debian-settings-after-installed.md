@@ -28,4 +28,5 @@
 
 * modify ip in /etc/network/interfaces 
 * modify hostname in /etc/hosts and /etc/hostname
+* at last reboot it
 
