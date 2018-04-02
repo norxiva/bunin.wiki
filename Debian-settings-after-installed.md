@@ -30,3 +30,6 @@
 * modify hostname in /etc/hosts and /etc/hostname
 * at last reboot it
 
+### install axel ( a useful download tool)
+
+    sudo apt install axel
