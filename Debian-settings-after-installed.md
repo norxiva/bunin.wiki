@@ -34,17 +34,3 @@ version: 8.7.1
 * modify hostname in /etc/hosts and /etc/hostname
 * at last reboot it
 
-### install axel ( a useful download tool)
-
-    sudo apt install axel
-
-#### usage
-
-    axel -n <thread number> <url>
-
-### scp usage
-
-e.g.
-
-    scp <localfile> <username>:<remote_ip>:<remote_path>
-
