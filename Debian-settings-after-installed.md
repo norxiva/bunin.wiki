@@ -1,3 +1,7 @@
+## Debian information
+
+version: 8.7.1
+
 ### open useful command alias by uncommenting the following line in .bashrc
 
     # some more ls aliases 
