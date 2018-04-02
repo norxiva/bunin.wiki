@@ -1,3 +1,9 @@
+### open useful command alias by uncommenting the following line in .bashrc
+
+    # some more ls aliases 
+    #alias ll='ls -l'
+    #alias la='ls -A'
+    #alias l='ls -CF'
 
 ### sudo install by root
 
@@ -18,9 +24,8 @@
 
     norxiva ALL=(ALL:ALL) NOPASSWD:ALL
 
-### open useful command alias by uncommenting the following line in .bashrc
+### modify ip and hostnamme after clone virtual machine
 
-    # some more ls aliases 
-    #alias ll='ls -l'
-    #alias la='ls -A'
-    #alias l='ls -CF'
+* modify ip in /etc/network/interfaces 
+* modify hostname in /etc/hosts and /etc/hostname
+
