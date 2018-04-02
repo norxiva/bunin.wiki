@@ -1,0 +1,3 @@
+# Spark information
+
+version 2.3.0-bin-hadoop2.7
