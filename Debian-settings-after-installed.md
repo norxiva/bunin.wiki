@@ -47,3 +47,13 @@ version: 8.7.1
     // software-properties-common: /usr/bin/add-apt-repository
     // software-properties-common: /usr/share/man/man1/add-apt-repository.1.gz
 
+### add-apt-repository
+
+#### add ppa(e.g.)
+
+    sudo add-apt-repository ppa:webupd8team/java
+
+#### remove ppa(e.g.)
+
+    sudo add-apt-repository --remove ppa:webupd8team/java
+
