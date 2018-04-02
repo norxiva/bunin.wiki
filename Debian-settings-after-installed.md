@@ -34,3 +34,15 @@ version: 8.7.1
 * modify hostname in /etc/hosts and /etc/hostname
 * at last reboot it
 
+### apt-file (tool for finding out which package is the command located)
+
+#### install
+
+    sudo apt install apt-file & apt-file update
+
+#### usage(e.g.)
+
+    apt-file search add-apt-repository
+
+    // python-software-properties: /usr/bin/add-apt-repository
+    // python-software-properties
