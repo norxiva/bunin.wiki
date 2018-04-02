@@ -44,5 +44,6 @@ version: 8.7.1
 
     apt-file search add-apt-repository
 
-    // python-software-properties: /usr/bin/add-apt-repository
-    // python-software-properties
+    // software-properties-common: /usr/bin/add-apt-repository
+    // software-properties-common: /usr/share/man/man1/add-apt-repository.1.gz
+
