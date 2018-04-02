@@ -33,3 +33,7 @@
 ### install axel ( a useful download tool)
 
     sudo apt install axel
+
+#### usage
+
+    axel -n <thread number> <url>
