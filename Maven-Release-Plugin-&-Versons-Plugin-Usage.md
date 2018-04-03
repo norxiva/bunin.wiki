@@ -1,5 +1,5 @@
 
-## maven-relase-plugin
+## maven-release-plugin
 
 ### append scm info and plugin configuration in pom.xml(e.g.)
 
