@@ -13,8 +13,18 @@
 ## config environment (~/.bashrc)
 
     export SPARK_HOME=/usr/local/spark/spark-2.2.1-bin-hadoop2.7/
-    export PATH=$PATH:$SPARK_HOME/bin
+    export PATH=$PATH:$SPARK_HOME/bin:$SPARK_HOME/sbin
     
+## run example
+
+    run-example SparkPi
+
+## hadoop-common-2.7.1-bin
+
+https://github.com/SweetInk/hadoop-common-2.7.1-bin
+
 ## spark-shell
+
+    
 
 
