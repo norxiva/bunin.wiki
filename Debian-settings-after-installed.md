@@ -57,3 +57,12 @@ version: 8.7.1
 
     sudo add-apt-repository --remove ppa:webupd8team/java
 
+### rz and sz
+
+    sudo apt install lrzsz
+
+#### usage
+
+    rz
+    sz <file>
+
