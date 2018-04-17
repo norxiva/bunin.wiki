@@ -1,22 +1,17 @@
-# Useful Tool Tips in Linux
-
 ## axel ( a useful download tool)
 
-### install
+### installation
 
     sudo apt install axel
 
-### usage (e.g.)
-
+### usage
     axel -n <thread number> <url>
-
 
 ## scp (transfer file between machines)
 
-### usage (e.g.)
+### usage
 
     scp <localfile> <username>:<remote_ip>:<remote_path>
-
 
 ## ssh-keygen (create ssh key)
 
@@ -33,3 +28,22 @@
 
     cat <pub file> >> ~/.ssh/authorized_keys
 
+## xclip (clip in command line)
+
+### installation
+
+    sudo apt install xclip
+
+### copy to clipboard
+
+    ls -al | xclip
+    pwd | xclip
+
+### copy file content to clipboard
+
+    xclip /etc/apt/source.list
+
+### output to standard output
+
+    xclip -o
+    xclip -o > ~/output.txt
