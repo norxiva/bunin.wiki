@@ -55,35 +55,61 @@ Ubuntu version based in Debian
 * modify hostname in /etc/hosts and /etc/hostname
 * at last reboot it
 
-### apt-file (tool for finding out which package is the command located)
+## apt-file (tool for finding out which package is the command located)
 
-#### install
+### install
 
     sudo apt install apt-file & apt-file update
 
-#### usage(e.g.)
+### usage
 
     apt-file search add-apt-repository
 
     // software-properties-common: /usr/bin/add-apt-repository
     // software-properties-common: /usr/share/man/man1/add-apt-repository.1.gz
 
-### add-apt-repository
+## add-apt-repository
 
-#### add ppa(e.g.)
+### add ppa(e.g.)
 
     sudo add-apt-repository ppa:webupd8team/java
 
-#### remove ppa(e.g.)
+### remove ppa(e.g.)
 
     sudo add-apt-repository --remove ppa:webupd8team/java
 
-### rz and sz
+## rz and sz (tranfer files tool)
 
     sudo apt install lrzsz
 
-#### usage
+### usage
 
     rz
     sz <file>
 
+
+## update-rc.d (service management tool in debian and ubnutu)
+
+### usage
+
+    update-rc.d [-n] [-f] name remove
+    update-rc.d [-n] name defaults
+    update-rc.d [-n] name
+    update-rc.d [-n] name disable|enable [ S|2|3|4|5 ]
+
+    sudo update-rc.d redis-server disable
+
+    sudo update-rc.d redis-server enable
+
+    sudo service --status-all
+    # ==>
+     [ + ]  acpi-fakekey
+     [ - ]  acpi-support
+     [ + ]  acpid
+     [ ? ]  alsa-utils
+     [ - ]  anacron
+    ...
+
+### reference
+
+http://blog.teeceepee.com/blog/2013/12/30/remove-unnecessary-auto-start-services/
