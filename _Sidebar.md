@@ -47,43 +47,29 @@
 
 ## MySQL
 
+* [Installation](https://github.com/norxiva/bunin/wiki/MySQL:-Installation)
 * [Backup with Xtrabackup](https://github.com/norxiva/bunin/wiki/MySQL:-Backup-with-Xtrabackup)
 * [Group Replication with Single Primary Mode](https://github.com/norxiva/bunin/wiki/MySQL:-Group-Replication-with-Single-Primary-Mode)
 
+## R
 
+* [Tips](https://github.com/norxiva/bunin/wiki/R:-Tips)
 
-## Debian
+## Scala
 
-* [Installation](https://github.com/norxiva/bunin/wiki/Debian:-Installation)
-* [Runlevel](https://github.com/norxiva/bunin/wiki/Debian:-Runlevel)
-
-## Debian
-
-* [Installation](https://github.com/norxiva/bunin/wiki/Debian:-Installation)
-* [Runlevel](https://github.com/norxiva/bunin/wiki/Debian:-Runlevel)
-
-## Debian
-
-* [Installation](https://github.com/norxiva/bunin/wiki/Debian:-Installation)
-* [Runlevel](https://github.com/norxiva/bunin/wiki/Debian:-Runlevel)
-
-## Debian
-
-* [Installation](https://github.com/norxiva/bunin/wiki/Debian:-Installation)
-* [Runlevel](https://github.com/norxiva/bunin/wiki/Debian:-Runlevel)
-
-## Debian
-
-* [Installation](https://github.com/norxiva/bunin/wiki/Debian:-Installation)
-* [Runlevel](https://github.com/norxiva/bunin/wiki/Debian:-Runlevel)
-
-
+* [Installation](https://github.com/norxiva/bunin/wiki/Scala:-Installation)
 
 ## Spark
 
-* [Spark Tips](https://github.com/norxiva/bunin/wiki/Spark-Tips)
-    * [Spark Quick Start](https://github.com/norxiva/bunin/wiki/Spark-Quick-Start)
+* [Tips](https://github.com/norxiva/bunin/wiki/Spark:-Tips)
 
-## Tips
+## Theory
 
-* [Tool Tips](https://github.com/norxiva/bunin/wiki/Tool-Tips)
+* [Concurrency vs. Parallelism](https://github.com/norxiva/bunin/wiki/Theory:-Concurrency-vs.-Parallelism)
+* [Deadlock vs. Starvation vs. Live lock](https://github.com/norxiva/bunin/wiki/Theory:-Deadlock-vs.-Starvation-vs.-Live-lock)
+* [Introduction of FUSE](https://github.com/norxiva/bunin/wiki/Theory:-Introduction-of-FUSE)
+* [Race Condition](https://github.com/norxiva/bunin/wiki/Theory:-Race-Condition)
+
+## ZooKeeper
+
+* [Cluster](https://github.com/norxiva/bunin/wiki/ZooKeeper:-Cluster)
