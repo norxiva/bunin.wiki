@@ -38,3 +38,5 @@ innodb_max_dirty_pages_pct 80%
 ## Reference
 
 https://www.cnblogs.com/claireyuancy/p/7258314.html
+
+https://www.cnblogs.com/zhouyusheng/p/8038224.html
