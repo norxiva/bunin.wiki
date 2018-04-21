@@ -35,6 +35,7 @@
 
 * [MariaDB Galera Cluster](https://github.com/norxiva/bunin/wiki/MariaDB-Galera-Cluster)
 * [MySQL Installation](https://github.com/norxiva/bunin/wiki/MySQL-Installation)
+* [MySQL optimize](https://github.com/norxiva/bunin/wiki/MySQL-optimize)
 * [MySQL Backup with Xtrabackup](https://github.com/norxiva/bunin/wiki/MySQL-Backup-with-Xtrabackup)
 * [MySQL Group Replication with Single Primary Mode](https://github.com/norxiva/bunin/wiki/MySQL-Group-Replication-with-Single-Primary-Mode)
 
