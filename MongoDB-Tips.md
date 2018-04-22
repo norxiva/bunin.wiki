@@ -21,3 +21,13 @@
 ## execute js by mongo command
 
     mongo 127.0.0.1:27017/test userfindone.js
+
+
+
+## optimize
+
+https://blog.csdn.net/happy_jijiawei/article/details/53737858
+
+https://www.jianshu.com/p/b77a33fbe824
+
+https://www.cnblogs.com/wang726zq/p/6797751.html
