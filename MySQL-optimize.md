@@ -40,3 +40,31 @@ innodb_max_dirty_pages_pct 80%
 https://www.cnblogs.com/claireyuancy/p/7258314.html
 
 https://www.cnblogs.com/zhouyusheng/p/8038224.html
+
+## Summary
+
+* 使用InnoDB引擎
+* innodb_flush_log_at_trx_commit = 2 能够获得接近的读取性能 (相差百倍)
+* innodb_file_per_table=1 （这个是默认值）
+* innodb_buffer_pool_size 调大 innodb_additional_mem_pool_size = 1/200 of buffer_pool， innodb_max_dirty_pages_pct 80%
+* 数据预热
+* 禁用 SWAP
+* 降低磁盘写入操作 innodb_log_file_size 设置为 0.25 * innodb_buffer_pool_size， innodb_flush_log_at_trx_commit = 1 则每次改动写入磁盘， innodb_flush_log_at_trx_commit = 0/2 每秒写入磁盘
+* 避免双写入缓冲 innodb_flush_method=O_DIRECT
+* 充分使用索引
+* 分析查询日志和慢查询日志 log-slow-queries
+* 单条查询最后添加 LIMIT 1，停止全表扫描。
+* 使用 IP 而不是域名做数据库路径。避免 DNS 解析问题
+* 不用 MYSQL 内置的函数。由于内置函数不会建立查询缓存。
+* EXPLAIN 你的 SELECT 查询
+* 在Join表的时候使用相当类型的例，并将其索引
+* 千万不要 ORDER BY RAND()
+* 避免 SELECT *
+* 永远为每张表设置一个ID，最好的是一个INT型的（推荐使用UNSIGNED）
+* 使用 ENUM 而不是 VARCHAR（这个个人觉得要慎用，否则后面alter table会是个坑，为了提升一点点的性能，不是很值）
+* 从 PROCEDURE ANALYSE() 取得建议
+* 尽可能的使用 NOT NULL
+* Prepared Statements
+* 把IP地址存成 UNSIGNED INT （这个仁者见仁，有适合的场景可以使用）
+* 垂直分割表（业务的关联性）
+* 拆分大的 DELETE 或 INSERT 语句
