@@ -25,3 +25,7 @@ modify \[Names count to use static import with '*':\] from 3 to 999
 modify idea.exe.vmoptions in the folder of idea.exe
 
 change -Xmx512m to -Xmx1024m
+
+### This custom Spring bean has not yet been parsed.
+
+If you put your cursor on the bean that has the warning a quick fix should pop up that will allow you to parse the bean definition.  You'll also get the benefit of code completion in the custom tags after that.
