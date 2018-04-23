@@ -41,3 +41,4 @@ https://www.cnblogs.com/wang726zq/p/6797751.html
 * 范式化/反范式化
 * 索引
 * db.getProfilingLevel()
+* 读写分离
