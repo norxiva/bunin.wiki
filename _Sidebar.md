@@ -43,6 +43,7 @@
 ## NoSQL
 
 * [MongoDB Tips](https://github.com/norxiva/bunin/wiki/MongoDB-Tips)
+* [Redis Tips](https://github.com/norxiva/bunin/wiki/Redis-Tips)
 
 
 ## Theory
