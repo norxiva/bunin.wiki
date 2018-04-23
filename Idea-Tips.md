@@ -5,3 +5,12 @@ modify .idea/workspace.xml
 append content below in \<component name="PropertiesComponent"\>
 
     <property name="dynamic.classpath" value="true" />
+
+### cancel import package.*
+
+Menu Path: Setting -> Editor -> Code Style -> Java -> Imports
+
+modify \[Class count to use import with '*':\] from 5 to 999
+
+modify \[Names count to use static import with '*':\] from 3 to 999
+
