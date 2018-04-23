@@ -14,3 +14,9 @@ modify \[Class count to use import with '*':\] from 5 to 999
 
 modify \[Names count to use static import with '*':\] from 3 to 999
 
+### format all code
+
+* select project directory
+* select menu: Code -> Format Code
+* choose optimise imports if you need
+
