@@ -20,3 +20,8 @@ modify \[Names count to use static import with '*':\] from 3 to 999
 * select menu: Code -> Format Code
 * choose optimise imports if you need
 
+### memory not enough
+
+modify idea.exe.vmoptions in the folder of idea.exe
+
+change -Xmx512m to -Xmx1024m
