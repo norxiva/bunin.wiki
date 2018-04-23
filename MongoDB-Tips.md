@@ -31,3 +31,13 @@ https://blog.csdn.net/happy_jijiawei/article/details/53737858
 https://www.jianshu.com/p/b77a33fbe824
 
 https://www.cnblogs.com/wang726zq/p/6797751.html
+
+## Summary
+
+* mongostat
+* db.test.find({age: “20”}).hint({age:1 }).explain(); 
+* limit
+* 热数据法
+* 范式化/反范式化
+* 索引
+* db.getProfilingLevel()
