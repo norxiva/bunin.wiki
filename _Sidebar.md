@@ -5,6 +5,8 @@
 * [Git Tips](https://github.com/norxiva/bunin/wiki/Git-Tips)
 * [Idea Tips](https://github.com/norxiva/bunin/wiki/Idea-Tips)
 * [Java Installation](https://github.com/norxiva/bunin/wiki/Java-Installation)
+* [Concurrent And Parallel](https://github.com/norxiva/bunin/wiki/Java-Concurrent-And-Parallel)
+* [JVM Optimse](https://github.com/norxiva/bunin/wiki/Java-JVM-Optimse)
 * [Maven Plugins](https://github.com/norxiva/bunin/wiki/Maven-Plugins)
 * [ZooKeeper Cluster](https://github.com/norxiva/bunin/wiki/ZooKeeper-Cluster)
 
