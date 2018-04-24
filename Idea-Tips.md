@@ -29,3 +29,7 @@ change -Xmx512m to -Xmx1024m
 ### This custom Spring bean has not yet been parsed.
 
 If you put your cursor on the bean that has the warning a quick fix should pop up that will allow you to parse the bean definition.  You'll also get the benefit of code completion in the custom tags after that.
+
+### import google style
+
+Menu: File -> Settings -> Editor —> Code Stytle -> Java, import google style scheme
