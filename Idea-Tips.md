@@ -32,4 +32,8 @@ If you put your cursor on the bean that has the warning a quick fix should pop u
 
 ### import google style
 
-Menu: File -> Settings -> Editor —> Code Stytle -> Java, import google style scheme
+Menu: File -> Settings -> Editor —> Code Style -> Java, import google style scheme
+
+### set hard wrap
+
+File -> Settings -> Editor -> Code Style
