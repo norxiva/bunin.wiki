@@ -36,4 +36,4 @@ Menu: File -> Settings -> Editor —> Code Style -> Java, import google style sc
 
 ### set hard wrap
 
-File -> Settings -> Editor -> Code Style
+File -> Settings -> Editor -> Code Style, hard wrap at '120' to '100'
