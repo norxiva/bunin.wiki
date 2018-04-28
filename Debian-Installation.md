@@ -113,3 +113,7 @@ Ubuntu version based in Debian
 ### reference
 
 http://blog.teeceepee.com/blog/2013/12/30/remove-unnecessary-auto-start-services/
+
+cdimage
+
+https://cdimage.debian.org/mirror/cdimage/archive/8.10.0/amd64/iso-dvd/
