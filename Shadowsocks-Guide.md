@@ -152,6 +152,10 @@ https://blog.csdn.net/vpsxxs/article/details/60762695
 
 http://www.jb51.net/yunying/104777.html
 
+HVM
+
+https://www.cnblogs.com/softidea/p/6207040.html
+
 shadowsocks
 
 https://github.com/shadowsocks/shadowsocks/wiki
