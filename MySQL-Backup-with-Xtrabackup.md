@@ -95,15 +95,25 @@ install missing packages yourself.
 
 ## recover backup
 
-    # recover full
-    sudo innobackupex --apply-log --redo-only <full_backup_path>
-    # recover first incremental backup
-    sudo innobackupex --apply-log --redo-only <full_backup_path> --incremental-dir=<1st incremental path>
-    # recover last incremental backup
-    sudo innobackupex --apply-log <full_backup_path> --incremental-dir=<last incremental path>
+```bash
+# recover full
+sudo innobackupex --apply-log --redo-only <full_backup_path>
+# recover first incremental backup
+sudo innobackupex --apply-log --redo-only <full_backup_path> --incremental-dir=<1st incremental path>
+# recover last incremental backup
+sudo innobackupex --apply-log <full_backup_path> --incremental-dir=<last incremental path>
 
-    # copy back
-    sudo innobackupex --copy-back <full_backup_path>
+# copy back
+sudo innobackupex --copy-back <full_backup_path>
 
-    sudo chown -R mysql:mysql <mysql_datadir>
-    sudo service mysql start
+sudo chown -R mysql:mysql <mysql_datadir>
+sudo service mysql start
+```
+
+## 问题汇总
+
+### centos 7 yum安装 percona-xtrabackup 时/etc/my.cnf冲突问题
+
+mysql 5.7 缺少mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm
+
+下载地址: mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm(http://ftp.ntu.edu.tw/MySQL/Downloads/MySQL-5.7/mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm​)
