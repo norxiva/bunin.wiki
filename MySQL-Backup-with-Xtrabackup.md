@@ -114,6 +114,4 @@ sudo service mysql start
 
 ### centos 7 yum安装 percona-xtrabackup 时/etc/my.cnf冲突问题
 
-mysql 5.7 缺少mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm
-
-下载地址: mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm(http://ftp.ntu.edu.tw/MySQL/Downloads/MySQL-5.7/mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm​)
+mysql 5.7 缺少 [mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm](http://ftp.ntu.edu.tw/MySQL/Downloads/MySQL-5.7/mysql-community-libs-compat-5.7.21-1.el7.x86_64.rpm​)
