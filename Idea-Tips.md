@@ -1,3 +1,7 @@
+### This custom Spring bean has not yet been parsed.
+
+https://intellij-support.jetbrains.com/hc/en-us/community/posts/206274479-This-custom-Spring-bean-has-not-yet-been-parsed-
+
 ### Error running $classname: Command line is too long. Shorten command line for $classname
 
 modify .idea/workspace.xml
