@@ -1,3 +1,10 @@
+## window idea git log 乱码
+
+https://blog.csdn.net/elegant__/article/details/76180154
+
+https://www.jianshu.com/p/406b6256d41a
+
+
 GitLab之添加SSH Keys（Windows）
 
 https://www.jianshu.com/p/a8de7dc19a46
