@@ -1,3 +1,9 @@
+## Problems
+
+### Failed to fetch https://repo.mongodb.org/apt/ubuntu/dists/xenial/mongodb-org/3.6/InRelease  Operation timed out after 0 milliseconds with 0 out of 0 bytes received
+
+use http instead of https
+
 
 ## create database and authorize
 
