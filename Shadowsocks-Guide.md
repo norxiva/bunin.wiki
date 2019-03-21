@@ -46,11 +46,11 @@ content:
 
 ### start shadowsocks service
 
-    # ssservice -c /etc/shadowsocks.json -d start
+    # sserver -c /etc/shadowsocks.json -d start
 
 ### stop shadowsocks service
 
-    # ssservice -c /etc/shadowsocks.json -d stop
+    # sserver -c /etc/shadowsocks.json -d stop
 
 ## shadowsocks client
 
