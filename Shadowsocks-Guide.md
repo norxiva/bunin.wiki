@@ -24,7 +24,7 @@ install and upgrade setuptools and wheel if Ubuntu 16.04 and above.
 content:
 
     {
-      "server": "your_vps_server_ip",
+      "server": "0.0.0.0",
       "server_port": 8388,
       "local_address": "127.0.0.1",
       "local_port": 1080,
